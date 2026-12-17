@@ -42,12 +42,12 @@ export function EconomyExplorer() {
               Bản đồ địa lý vành đai Thái Bình Dương
             </p>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#0F1D2C] tracking-tight">
-              Khám phá 21 nền kinh tế thành viên
+              Khám phá 21 nền kinh tế thành viên APEC
             </h2>
             <p className="mt-2 text-sm sm:text-base text-[#33495E] max-w-3xl">
-              Tương tác trực tiếp trên bản đồ APEC: phóng to, kéo di chuyển, tìm kiếm thành viên,
-              đổi màu theo chỉ số, xem khu vực Biển Đông cùng quần đảo Hoàng Sa và Trường Sa, hoặc
-              theo dõi dòng thời gian các kỳ hội nghị 1989–2027.
+              Tương tác trực tiếp trên bản đồ 21 nền kinh tế thành viên APEC: phóng to, kéo di
+              chuyển, tìm kiếm thành viên, đổi màu theo chỉ số, xem khu vực Biển Đông cùng quần đảo
+              Hoàng Sa và Trường Sa, hoặc theo dõi dòng thời gian các kỳ hội nghị 1989–2027.
             </p>
           </div>
         </div>
@@ -61,7 +61,7 @@ export function EconomyExplorer() {
           }
           role={isExpanded ? 'dialog' : undefined}
           aria-modal={isExpanded ? true : undefined}
-          aria-label={isExpanded ? 'Bản đồ 21 nền kinh tế APEC ở chế độ toàn màn hình' : undefined}
+          aria-label={isExpanded ? 'Bản đồ 21 nền kinh tế thành viên APEC ở chế độ toàn màn hình' : undefined}
         >
           <div
             className={`scheme-light bg-white border-2 border-[#24A4D3]/30 rounded-2xl overflow-hidden shadow-[0_18px_42px_-16px_rgba(11,99,135,0.28)] flex flex-col ${
@@ -79,7 +79,7 @@ export function EconomyExplorer() {
                 </span>
                 <div className="min-w-0">
                   <p className="text-xs sm:text-sm font-bold text-[#0F1D2C] truncate">
-                    Bản đồ tương tác 21 nền kinh tế APEC
+                    Bản đồ tương tác 21 nền kinh tế thành viên APEC
                   </p>
                   <p className="hidden md:block text-xs text-[#475A6E] truncate">
                     Kéo để di chuyển · Cuộn chuột để phóng to/thu nhỏ · Bấm thành viên hoặc mốc năm 1989–2027

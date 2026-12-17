@@ -14,7 +14,7 @@ export const APEC_TOPICS: ApecTopic[] = [
     id: 'history',
     title: 'Lịch sử & Hình thành',
     shortTitle: 'Lịch sử',
-    description: 'Quá trình thành lập từ năm 1989, cơ chế hoạt động và các cột mốc mở rộng 21 nền kinh tế.',
+    description: 'Quá trình thành lập từ năm 1989, cơ chế hoạt động và các cột mốc mở rộng 21 nền kinh tế thành viên APEC.',
     colorHex: '#42AE85',
     textHex: '#156A4B',
     softBg: 'rgba(66, 174, 133, 0.16)',
@@ -47,7 +47,7 @@ export const APEC_TOPICS: ApecTopic[] = [
     id: 'economy',
     title: 'Kinh tế & Thế mạnh',
     shortTitle: 'Thế mạnh',
-    description: 'Các ngành xuất khẩu chủ lực, đồng tiền giao dịch và động lực tăng trưởng của các nền kinh tế.',
+    description: 'Các ngành xuất khẩu chủ lực, đồng tiền giao dịch và động lực tăng trưởng của các nền kinh tế thành viên APEC.',
     colorHex: '#FFCC00',
     textHex: '#7A5B00',
     softBg: 'rgba(255, 204, 0, 0.22)',
@@ -79,7 +79,7 @@ export const APEC_TOPICS: ApecTopic[] = [
 ];
 
 export const REGION_FILTERS: { id: RegionId; label: string }[] = [
-  { id: 'all', label: 'Tất cả 21 nền kinh tế' },
+  { id: 'all', label: 'Tất cả 21 nền kinh tế thành viên APEC' },
   { id: 'southeast-asia', label: 'Đông Nam Á' },
   { id: 'east-asia', label: 'Đông Á' },
   { id: 'americas', label: 'Châu Mỹ' },
@@ -99,7 +99,7 @@ export const APEC_ECONOMIES: ApecEconomy[] = [
     currencyCode: 'VND',
     keyIndustries: ['Điện tử & linh kiện', 'Nông sản xuất khẩu (cà phê, gạo)', 'Dệt may & du lịch'],
     hostYears: '2006 (Hà Nội), 2017 (Đà Nẵng), 2027 (dự kiến)',
-    highlight: 'Là thành viên tích cực thúc đẩy chuyển đổi số, kinh tế xanh và hỗ trợ doanh nghiệp nhỏ và vừa trong APEC.',
+    highlight: 'Là nền kinh tế thành viên APEC tích cực thúc đẩy chuyển đổi số, kinh tế xanh và hỗ trợ doanh nghiệp nhỏ và vừa.',
     accentHex: '#98C44C',
     mapX: 256,
     mapY: 266,
@@ -184,7 +184,7 @@ export const APEC_ECONOMIES: ApecEconomy[] = [
     currencyCode: 'BND',
     keyIndustries: ['Năng lượng & dầu khí', 'Dịch vụ hàng hải', 'Đa dạng hóa kinh tế xanh'],
     hostYears: '2000',
-    highlight: 'Một trong 12 nền kinh tế sáng lập APEC, tích cực kết nối thương mại nội khối Đông Nam Á - Thái Bình Dương.',
+    highlight: 'Một trong 12 nền kinh tế thành viên APEC sáng lập, tích cực kết nối thương mại nội khối Đông Nam Á - Thái Bình Dương.',
     accentHex: '#FFCC00',
     mapX: 282,
     mapY: 312,
@@ -269,7 +269,7 @@ export const APEC_ECONOMIES: ApecEconomy[] = [
     currencyCode: 'HKD',
     keyIndustries: ['Dịch vụ tài chính quốc tế', 'Cảng trung chuyển tự do', 'Logistics hàng không'],
     hostYears: 'Chưa đăng cai Tuần lễ Cấp cao',
-    highlight: 'Một trong những trung tâm tài chính và thương mại tự do năng động bậc nhất tại vành đai Châu Á - Thái Bình Dương.',
+    highlight: 'Một trong những trung tâm tài chính và thương mại tự do năng động bậc nhất tại vành đai châu Á-Thái Bình Dương.',
     accentHex: '#24A4D3',
     mapX: 300,
     mapY: 222,
@@ -451,7 +451,7 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
   {
     id: 'q-his-1',
     topicId: 'history',
-    question: 'Diễn đàn Hợp tác Kinh tế Châu Á - Thái Bình Dương (APEC) được thành lập vào năm nào và tại thành phố nào?',
+    question: 'Diễn đàn Hợp tác Kinh tế châu Á-Thái Bình Dương (APEC) được thành lập vào năm nào và tại thành phố nào?',
     options: [
       'Năm 1989 tại Canberra (Australia)',
       'Năm 1991 tại Seoul (Hàn Quốc)',
@@ -460,28 +460,28 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
     ],
     correctIndex: 0,
     hint: 'Hội nghị cấp Bộ trưởng đầu tiên diễn ra ở Châu Đại Dương vào cuối thập niên 1980.',
-    explanation: 'APEC chính thức được thành lập vào tháng 11 năm 1989 tại Canberra, Australia với sự tham gia của 12 nền kinh tế sáng lập nhằm thúc đẩy đối thoại và liên kết kinh tế khu vực.',
-    keyFact: 'APEC ra đời năm 1989 tại Canberra với 12 nền kinh tế sáng lập.',
+    explanation: 'Diễn đàn Hợp tác Kinh tế châu Á-Thái Bình Dương (APEC) chính thức được thành lập vào tháng 11 năm 1989 tại Canberra, Australia với sự tham gia của 12 nền kinh tế thành viên APEC sáng lập nhằm thúc đẩy đối thoại và liên kết kinh tế khu vực.',
+    keyFact: 'APEC ra đời năm 1989 tại Canberra với 12 nền kinh tế thành viên APEC sáng lập.',
   },
   {
     id: 'q-his-2',
     topicId: 'history',
-    question: 'Hiện nay, APEC có bao nhiêu nền kinh tế thành viên cùng tham gia hợp tác?',
+    question: 'Hiện nay có bao nhiêu nền kinh tế thành viên APEC cùng tham gia hợp tác?',
     options: [
-      '18 nền kinh tế thành viên',
-      '21 nền kinh tế thành viên',
-      '24 nền kinh tế thành viên',
-      '15 nền kinh tế thành viên',
+      '18 nền kinh tế thành viên APEC',
+      '21 nền kinh tế thành viên APEC',
+      '24 nền kinh tế thành viên APEC',
+      '15 nền kinh tế thành viên APEC',
     ],
     correctIndex: 1,
     hint: 'Từ 12 thành viên sáng lập ban đầu, APEC mở rộng qua 4 đợt kết nạp (1991, 1993, 1994 và 1998).',
-    explanation: 'Sau đợt kết nạp năm 1998 gồm Việt Nam, Nga và Peru, APEC giữ ổn định quy mô 21 nền kinh tế thành viên nằm dọc vành đai Thái Bình Dương.',
-    keyFact: 'APEC gồm 21 nền kinh tế thành viên dọc vành đai Thái Bình Dương.',
+    explanation: 'Sau đợt kết nạp năm 1998 gồm Việt Nam, Nga và Peru, diễn đàn giữ ổn định quy mô 21 nền kinh tế thành viên APEC nằm dọc vành đai Thái Bình Dương.',
+    keyFact: 'Diễn đàn gồm 21 nền kinh tế thành viên APEC dọc vành đai Thái Bình Dương.',
   },
   {
     id: 'q-his-3',
     topicId: 'history',
-    question: 'Vì sao trong các văn kiện chính thức của APEC, các thành viên được gọi là "nền kinh tế thành viên"?',
+    question: 'Vì sao trong các văn kiện chính thức, các thành viên được gọi là "nền kinh tế thành viên APEC"?',
     options: [
       'Vì APEC chỉ tập trung vào lĩnh vực ngân hàng trung ương',
       'Vì trọng tâm hợp tác của APEC là thương mại và kinh tế, không phải tổ chức chính trị',
@@ -490,13 +490,13 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
     ],
     correctIndex: 1,
     hint: 'Hãy nghĩ đến bản chất cốt lõi và nguyên tắc hợp tác phi ràng buộc của diễn đàn.',
-    explanation: 'APEC là diễn đàn hợp tác kinh tế - thương mại dựa trên đồng thuận và tự nguyện, vì vậy sử dụng thuật ngữ "nền kinh tế thành viên" để nhấn mạnh trọng tâm phát triển kinh tế và tạo thuận lợi giao thương.',
-    keyFact: 'APEC gọi các thành viên là "nền kinh tế thành viên" vì tập trung vào hợp tác kinh tế.',
+    explanation: 'APEC là diễn đàn hợp tác kinh tế - thương mại dựa trên đồng thuận và tự nguyện, vì vậy sử dụng thuật ngữ "nền kinh tế thành viên APEC" để nhấn mạnh trọng tâm phát triển kinh tế và tạo thuận lợi giao thương.',
+    keyFact: 'Thuật ngữ "nền kinh tế thành viên APEC" được dùng vì diễn đàn tập trung vào hợp tác kinh tế.',
   },
   {
     id: 'q-his-4',
     topicId: 'history',
-    question: 'Trụ sở thường trực của Ban Thư ký APEC hiện được đặt tại nền kinh tế thành viên nào?',
+    question: 'Trụ sở thường trực của Ban Thư ký APEC hiện được đặt tại nền kinh tế thành viên APEC nào?',
     options: [
       'Nhật Bản',
       'Australia',
@@ -505,7 +505,7 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
     ],
     correctIndex: 2,
     hint: 'Đây là trung tâm tài chính và hàng hải nổi tiếng ở Đông Nam Á.',
-    explanation: 'Ban Thư ký APEC được thành lập năm 1993 và đặt trụ sở thường trực tại Singapore nhằm điều phối các dự án, nghiên cứu chính sách và hỗ trợ nền kinh tế chủ nhà hằng năm.',
+    explanation: 'Ban Thư ký APEC được thành lập năm 1993 và đặt trụ sở thường trực tại Singapore nhằm điều phối các dự án, nghiên cứu chính sách và hỗ trợ nền kinh tế thành viên APEC chủ nhà hằng năm.',
     keyFact: 'Ban Thư ký APEC đặt trụ sở thường trực tại Singapore từ năm 1993.',
   },
 
@@ -513,16 +513,16 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
   {
     id: 'q-con-1',
     topicId: 'connectivity',
-    question: 'Thẻ đi lại doanh nhân APEC (ABTC) mang lại lợi ích thiết thực nào cho doanh nhân các nền kinh tế thành viên?',
+    question: 'Thẻ đi lại doanh nhân APEC (ABTC) mang lại lợi ích thiết thực nào cho doanh nhân các nền kinh tế thành viên APEC?',
     options: [
       'Miễn hoàn toàn thuế xuất nhập khẩu hàng hóa',
-      'Tạo thuận lợi nhập cảnh ngắn hạn với làn ưu tiên tại sân bay của các nền kinh tế tham gia',
+      'Tạo thuận lợi nhập cảnh ngắn hạn với làn ưu tiên tại sân bay của các nền kinh tế thành viên APEC tham gia',
       'Cấp hộ chiếu chung dùng thay cho hộ chiếu cá nhân',
       'Miễn phí toàn bộ vé máy bay trong khu vực APEC',
     ],
     correctIndex: 1,
     hint: 'Thẻ này giúp rút ngắn thủ tục xuất nhập cảnh khi đi công tác thương mại.',
-    explanation: 'Thẻ ABTC (APEC Business Travel Card) giúp doanh nhân được duyệt trước thủ tục nhập cảnh ngắn hạn và sử dụng làn ưu tiên tại nhiều sân bay quốc tế thuộc các nền kinh tế tham gia chương trình.',
+    explanation: 'Thẻ ABTC (APEC Business Travel Card) giúp doanh nhân được duyệt trước thủ tục nhập cảnh ngắn hạn và sử dụng làn ưu tiên tại nhiều sân bay quốc tế thuộc các nền kinh tế thành viên APEC tham gia chương trình.',
     keyFact: 'Thẻ ABTC hỗ trợ nhập cảnh thuận tiện và có làn ưu tiên sân bay cho doanh nhân.',
   },
   {
@@ -558,7 +558,7 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
   {
     id: 'q-con-4',
     topicId: 'connectivity',
-    question: 'Sáng kiến "Cơ chế Một cửa" (Single Window) được các nền kinh tế APEC đẩy mạnh nhằm mục đích gì?',
+    question: 'Sáng kiến "Cơ chế Một cửa" (Single Window) được các nền kinh tế thành viên APEC đẩy mạnh nhằm mục đích gì?',
     options: [
       'Xây dựng chung một sàn chứng khoán duy nhất',
       'Số hóa và đơn giản hóa thủ tục hải quan, thông quan hàng hóa nhanh hơn',
@@ -575,7 +575,7 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
   {
     id: 'q-vn-1',
     topicId: 'vietnam',
-    question: 'Việt Nam chính thức gia nhập Diễn đàn Hợp tác Kinh tế Châu Á - Thái Bình Dương (APEC) vào năm nào?',
+    question: 'Việt Nam chính thức gia nhập Diễn đàn Hợp tác Kinh tế châu Á-Thái Bình Dương (APEC) vào năm nào?',
     options: [
       'Năm 1995',
       'Năm 1998',
@@ -584,7 +584,7 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
     ],
     correctIndex: 1,
     hint: 'Việt Nam gia nhập cùng đợt với Peru và Nga.',
-    explanation: 'Tháng 11 năm 1998, Việt Nam chính thức trở thành thành viên APEC tại Hội nghị Bộ trưởng ở Kuala Lumpur (Malaysia), đánh dấu bước hội nhập kinh tế quốc tế sâu rộng.',
+    explanation: 'Tháng 11 năm 1998, Việt Nam chính thức trở thành nền kinh tế thành viên APEC tại Hội nghị Bộ trưởng ở Kuala Lumpur (Malaysia), đánh dấu bước hội nhập kinh tế quốc tế sâu rộng.',
     keyFact: 'Việt Nam gia nhập APEC năm 1998 cùng với Nga và Peru.',
   },
   {
@@ -652,7 +652,7 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
   {
     id: 'q-eco-2',
     topicId: 'economy',
-    question: 'Hai nền kinh tế Nam Mỹ nào là thành viên APEC và có thế mạnh xuất khẩu khoáng sản (như đồng), nông sản tươi và thủy sản?',
+    question: 'Hai nền kinh tế thành viên APEC nào ở Nam Mỹ có thế mạnh xuất khẩu khoáng sản (như đồng), nông sản tươi và thủy sản?',
     options: [
       'Brazil và Argentina',
       'Chile và Peru',
@@ -661,13 +661,13 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
     ],
     correctIndex: 1,
     hint: 'Cả hai đều có đường bờ biển dài tiếp giáp trực tiếp với Thái Bình Dương.',
-    explanation: 'Chile (gia nhập 1994) và Peru (gia nhập 1998) là hai nền kinh tế Nam Mỹ thuộc APEC, nổi tiếng với xuất khẩu khoáng sản, nông sản chất lượng cao, trái cây tươi và thủy sản.',
-    keyFact: 'Chile và Peru là hai nền kinh tế Nam Mỹ thuộc APEC có thế mạnh khoáng sản và nông sản.',
+    explanation: 'Chile (gia nhập 1994) và Peru (gia nhập 1998) là hai nền kinh tế thành viên APEC ở Nam Mỹ, nổi tiếng với xuất khẩu khoáng sản, nông sản chất lượng cao, trái cây tươi và thủy sản.',
+    keyFact: 'Chile và Peru là hai nền kinh tế thành viên APEC ở Nam Mỹ có thế mạnh khoáng sản và nông sản.',
   },
   {
     id: 'q-eco-3',
     topicId: 'economy',
-    question: 'Nhóm các nền kinh tế APEC đóng góp xấp xỉ bao nhiêu phần trăm tổng GDP toàn cầu?',
+    question: 'Nhóm 21 nền kinh tế thành viên APEC đóng góp xấp xỉ bao nhiêu phần trăm tổng GDP toàn cầu?',
     options: [
       'Khoảng 25% GDP toàn cầu',
       'Khoảng 40% GDP toàn cầu',
@@ -676,13 +676,13 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
     ],
     correctIndex: 2,
     hint: 'APEC quy tụ nhiều trung tâm kinh tế và thương mại năng động bậc nhất thế giới.',
-    explanation: 'Với 21 nền kinh tế năng động dọc vành đai Thái Bình Dương, APEC hiện chiếm hơn 60% tổng GDP toàn cầu và gần một nửa kim ngạch thương mại quốc tế.',
-    keyFact: '21 nền kinh tế APEC đóng góp hơn 60% GDP và gần 50% thương mại toàn cầu.',
+    explanation: 'Với 21 nền kinh tế thành viên APEC năng động dọc vành đai Thái Bình Dương, diễn đàn hiện chiếm hơn 60% tổng GDP toàn cầu và gần một nửa kim ngạch thương mại quốc tế.',
+    keyFact: '21 nền kinh tế thành viên APEC đóng góp hơn 60% GDP và gần 50% thương mại toàn cầu.',
   },
   {
     id: 'q-eco-4',
     topicId: 'economy',
-    question: 'Nền kinh tế thành viên nào nổi bật với ngành sản xuất sữa công nghệ cao, nông nghiệp bền vững và du lịch sinh thái?',
+    question: 'Nền kinh tế thành viên APEC nào nổi bật với ngành sản xuất sữa công nghệ cao, nông nghiệp bền vững và du lịch sinh thái?',
     options: [
       'New Zealand',
       'Hồng Kông (Trung Quốc)',
@@ -691,7 +691,7 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
     ],
     correctIndex: 0,
     hint: 'Nền kinh tế này nằm ở Châu Đại Dương và sử dụng đồng Đô la New Zealand (NZD).',
-    explanation: 'New Zealand là nền kinh tế tiên phong về nông nghiệp xanh, chế biến sữa chất lượng cao xuất khẩu khắp Châu Á - Thái Bình Dương và phát triển du lịch sinh thái bền vững.',
+    explanation: 'New Zealand là nền kinh tế thành viên APEC tiên phong về nông nghiệp xanh, chế biến sữa chất lượng cao xuất khẩu khắp châu Á-Thái Bình Dương và phát triển du lịch sinh thái bền vững.',
     keyFact: 'New Zealand nổi bật với nông nghiệp bền vững, xuất khẩu sữa và du lịch sinh thái.',
   },
 
@@ -703,7 +703,7 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
     options: [
       'Các nhà lãnh đạo cùng mặc trang phục truyền thống của nền kinh tế chủ nhà khi chụp ảnh chung',
       'Tổ chức giải đấu bóng đá giao hữu giữa các bộ trưởng',
-      'Phát hành chung một bộ tem thư bắt buộc trong 21 nền kinh tế',
+      'Phát hành chung một bộ tem thư bắt buộc trong 21 nền kinh tế thành viên APEC',
       'Sử dụng một ngôn ngữ giao tiếp duy nhất cho tất cả các sự kiện văn hóa',
     ],
     correctIndex: 0,
@@ -770,7 +770,7 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
     ],
     correctIndex: 0,
     hint: 'Được đặt tên theo trung tâm hành chính của Malaysia — chủ nhà APEC năm 2020.',
-    explanation: 'Tầm nhìn Putrajaya 2040 được thông qua năm 2020 với mục tiêu xây dựng cộng đồng Châu Á - Thái Bình Dương mở, năng động, tự cường và hòa bình vào năm 2040.',
+    explanation: 'Tầm nhìn Putrajaya 2040 được thông qua năm 2020 với mục tiêu xây dựng cộng đồng châu Á-Thái Bình Dương mở, năng động, tự cường và hòa bình vào năm 2040.',
     keyFact: 'Tầm nhìn Putrajaya 2040 định hướng APEC trở thành cộng đồng mở, năng động và tự cường.',
   },
   {
@@ -799,9 +799,9 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
       'Các quỹ đầu tư hạ tầng',
     ],
     correctIndex: 1,
-    hint: 'Chiếm đại đa số lực lượng lao động và doanh nghiệp tại hầu hết các nền kinh tế.',
-    explanation: 'Doanh nghiệp siêu nhỏ, nhỏ và vừa (MSMEs) chiếm trên 97% tổng số doanh nghiệp và tạo ra hơn một nửa việc làm tại các nền kinh tế APEC, nên luôn là ưu tiên trọng tâm trong hợp tác khu vực.',
-    keyFact: 'Doanh nghiệp siêu nhỏ, nhỏ và vừa (MSMEs) chiếm hơn 97% tổng số doanh nghiệp APEC.',
+    hint: 'Chiếm đại đa số lực lượng lao động và doanh nghiệp tại hầu hết các nền kinh tế thành viên APEC.',
+    explanation: 'Doanh nghiệp siêu nhỏ, nhỏ và vừa (MSMEs) chiếm trên 97% tổng số doanh nghiệp và tạo ra hơn một nửa việc làm tại các nền kinh tế thành viên APEC, nên luôn là ưu tiên trọng tâm trong hợp tác khu vực.',
+    keyFact: 'Doanh nghiệp siêu nhỏ, nhỏ và vừa (MSMEs) chiếm hơn 97% tổng số doanh nghiệp tại các nền kinh tế thành viên APEC.',
   },
   {
     id: 'q-vis-4',
@@ -811,7 +811,7 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
       '2005 cho kinh tế phát triển và 2015 cho kinh tế đang phát triển',
       '2010 cho kinh tế phát triển và 2020 cho kinh tế đang phát triển',
       '2015 cho kinh tế phát triển và 2025 cho kinh tế đang phát triển',
-      '2000 cho toàn bộ các nền kinh tế thành viên',
+      '2000 cho toàn bộ các nền kinh tế thành viên APEC',
     ],
     correctIndex: 1,
     hint: 'Cột mốc hoàn thành cuối cùng trùng khớp với năm thông qua Tầm nhìn Putrajaya 2040.',
@@ -821,7 +821,7 @@ export const APEC_QUESTIONS: ApecQuestion[] = [
 ];
 
 export const APEC_STATS = [
-  { label: 'Nền kinh tế thành viên', value: 21, suffix: '', colorHex: '#42AE85' },
+  { label: 'Nền kinh tế thành viên APEC', value: 21, suffix: '', colorHex: '#42AE85' },
   { label: 'Năm thành lập diễn đàn', value: 1989, suffix: '', colorHex: '#24A4D3' },
   { label: 'Câu hỏi tương tác', value: APEC_QUESTIONS.length, suffix: '', colorHex: '#E1674C' },
   { label: 'Chủ đề khám phá', value: APEC_TOPICS.length, suffix: '', colorHex: '#AB69CE' },

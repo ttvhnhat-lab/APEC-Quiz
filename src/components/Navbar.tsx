@@ -11,7 +11,7 @@ const NAV_LINKS = [
   { id: 'overview', label: 'Tổng quan' },
   { id: 'quiz', label: 'Trắc nghiệm' },
   { id: 'flashcards', label: 'Thẻ hỏi đáp' },
-  { id: 'economies', label: '21 nền kinh tế' },
+  { id: 'economies', label: '21 nền kinh tế thành viên APEC' },
 ];
 
 export function Navbar({ activeSection, onNavigate, onStartQuickQuiz }: NavbarProps) {
@@ -35,11 +35,11 @@ export function Navbar({ activeSection, onNavigate, onStartQuickQuiz }: NavbarPr
           }}
           className="font-display text-lg font-extrabold tracking-tight apec-gradient-text whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#24A4D3] rounded-sm"
         >
-          APEC Khám Phá
+          Tìm hiểu về APEC
         </a>
 
         {/* Zone 2: 4 concise single-line nav links */}
-        <nav aria-label="Điều hướng chính" className="hidden md:flex items-center gap-7">
+        <nav aria-label="Điều hướng chính" className="hidden md:flex items-center gap-5 lg:gap-7">
           {NAV_LINKS.map((link) => {
             const isActive = activeSection === link.id;
             return (

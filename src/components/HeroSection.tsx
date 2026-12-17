@@ -205,13 +205,13 @@ export function HeroSection({ progress, onStartQuiz, onNavigate }: HeroSectionPr
           <div className="lg:col-span-7 flex flex-col justify-between">
             <div>
               <p className="text-sm font-semibold text-[#156A4B] mb-4 flex flex-wrap items-center gap-2">
-                <span>Diễn đàn Hợp tác Kinh tế Châu Á - Thái Bình Dương</span>
+                <span>Diễn đàn Hợp tác Kinh tế châu Á-Thái Bình Dương (APEC)</span>
                 <span aria-hidden="true" className="text-[#24A4D3]">·</span>
                 <span className="font-mono-num text-[#0B6387]">1989 – Hiện tại</span>
               </p>
 
               <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.45rem] font-extrabold leading-[1.08] tracking-tight text-[#0F1D2C] max-w-2xl">
-                Tìm hiểu về các nền kinh tế{' '}
+                Tìm hiểu về các nền kinh tế thành viên{' '}
                 <span className="relative inline-block apec-gradient-text">
                   APEC
                   <span
@@ -223,8 +223,8 @@ export function HeroSection({ progress, onStartQuiz, onNavigate }: HeroSectionPr
 
               <p className="mt-5 text-base sm:text-lg leading-relaxed text-[#33495E] max-w-xl">
                 Khám phá lịch sử hình thành, kết nối thương mại xuyên Thái Bình Dương, dấu ấn Việt
-                Nam và thế mạnh nổi bật của 21 nền kinh tế thành viên qua bộ câu hỏi trắc nghiệm,
-                thẻ lật 3D và bản đồ tương tác sống động.
+                Nam và thế mạnh nổi bật của 21 nền kinh tế thành viên APEC qua bộ câu hỏi trắc
+                nghiệm, thẻ lật 3D và bản đồ tương tác sống động.
               </p>
             </div>
 
@@ -254,7 +254,7 @@ export function HeroSection({ progress, onStartQuiz, onNavigate }: HeroSectionPr
                   className="inline-flex items-center gap-2 px-4 py-3.5 text-sm font-semibold text-[#156A4B] hover:text-[#0F1D2C] rounded-xl transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#42AE85] cursor-pointer"
                 >
                   <Compass className="w-4 h-4 text-[#42AE85]" />
-                  <span>Bản đồ 21 nền kinh tế</span>
+                  <span>Bản đồ 21 nền kinh tế thành viên APEC</span>
                 </button>
               </div>
 

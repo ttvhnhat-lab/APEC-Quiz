@@ -103,7 +103,7 @@ export function calculateQuizSummary(records: readonly QuizAnswerRecord[]): {
   let tierMessage = 'Bạn đã làm quen với những nét cơ bản về APEC. Hãy xem lại thẻ hỏi đáp để ghi nhớ sâu hơn.';
   if (accuracyPercent >= 90) {
     tierTitle = 'Chuyên gia APEC xuất sắc';
-    tierMessage = 'Bạn nắm vững lịch sử, kết nối thương mại, văn hóa và tầm nhìn hợp tác của 21 nền kinh tế APEC.';
+    tierMessage = 'Bạn nắm vững lịch sử, kết nối thương mại, văn hóa và tầm nhìn hợp tác của 21 nền kinh tế thành viên APEC.';
   } else if (accuracyPercent >= 70) {
     tierTitle = 'Nhà khám phá am hiểu';
     tierMessage = 'Kết quả rất ấn tượng! Chỉ cần ôn thêm một vài chi tiết nhỏ là bạn sẽ đạt điểm tuyệt đối.';

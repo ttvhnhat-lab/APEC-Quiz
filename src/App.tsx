@@ -139,10 +139,10 @@ export default function App() {
         <div className="h-1.5 w-full apec-spectrum-flow" aria-hidden="true" />
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-9 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-sm text-white/80">
           <div>
-            <p className="font-display font-bold text-white text-base">APEC Khám Phá</p>
+            <p className="font-display font-bold text-white text-base">Tìm hiểu về APEC</p>
             <p className="mt-1 text-xs text-white/75">
-              Tài liệu tương tác tìm hiểu 21 nền kinh tế thành viên Diễn đàn Hợp tác Kinh tế Châu Á
-              - Thái Bình Dương.
+              Tài liệu tương tác tìm hiểu 21 nền kinh tế thành viên APEC — Diễn đàn Hợp tác Kinh tế
+              châu Á-Thái Bình Dương (APEC).
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-semibold">
@@ -165,7 +165,7 @@ export default function App() {
               onClick={() => scrollToSection('economies')}
               className="hover:text-[#24A4D3] transition-colors cursor-pointer"
             >
-              21 nền kinh tế
+              21 nền kinh tế thành viên APEC
             </button>
           </div>
         </div>
