@@ -50,6 +50,7 @@ svg{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:
 text{font-family:inherit;fill:#fff;stroke:var(--halo);stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round;text-anchor:middle;pointer-events:none;font-weight:600}
 text.phu{font-weight:400;fill:#cfe3ea;font-size:12px}text.bien{font-style:italic;font-weight:400;fill:#b9dbe7;stroke:none}text.do{font-weight:500;font-size:12px;text-anchor:start}
 .td{fill:#fff;stroke:var(--halo);stroke-width:1.5;pointer-events:none}.ghim{fill:#fff;stroke:#c8291f;stroke-width:4;pointer-events:none}
+.chi line{fill:none;stroke-linecap:round;pointer-events:none}.chi .nen{stroke:var(--halo);stroke-width:3.2;stroke-opacity:.85}.chi .net{stroke:#fff;stroke-width:1.3;stroke-opacity:.92}
 .vung{position:absolute;top:12px;left:12px;right:68px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;pointer-events:none}.vung::-webkit-scrollbar{display:none}
 .vung button,.phong button{pointer-events:auto;flex:none;background:var(--bg);color:var(--ink);border-radius:8px;min-height:44px;padding:0 14px;font-size:15px;font-weight:500;box-shadow:0 1px 4px #0004}
 .vung button:hover,.phong button:hover{background:var(--hover)}
@@ -108,7 +109,7 @@ const TV=[
 ["CAN","124","Canada","Canada","Ca-na-đa","6 và 7-11-1989",1989,2319.900,41651653,"Ottawa",[-75.70,45.42],[-107,59],"#f08fa3"],
 ["CHL","152","Chile","Chile","Chi-lê","11 và 12-11-1994",1994,357.371,19859921,"Santiago",[-70.67,-33.45],[-73,-38],"#b9a3dc"],
 ["CHN","156","Trung Quốc","People's Republic of China","Trung Hoa","12 đến 14-11-1991",1991,19498.039,1406585000,"Bắc Kinh",[116.40,39.90],[102,35],"#eeb443"],
-["HKG","344","Hồng Công, Trung Quốc","Hong Kong, China","Hồng Kông Hương Cảng","12 đến 14-11-1991",1991,427.310,7498900,"",null,[114.17,22.32],"#f8d794"],
+["HKG","344","Hồng Công-Trung Quốc","Hong Kong, China","Hồng Kông Hương Cảng Hồng Công, Trung Quốc","12 đến 14-11-1991",1991,427.310,7498900,"",null,[114.17,22.32],"#f8d794"],
 ["IDN","360","Indonesia","Indonesia","In-đô-nê-xi-a","6 và 7-11-1989",1989,1445.643,285721236,"Jakarta",[106.85,-6.21],[114,-2.5],"#8ccf9f"],
 ["JPN","392","Nhật Bản","Japan","Nhật","6 và 7-11-1989",1989,4435.163,123366734,"Tokyo",[139.69,35.69],[138,37],"#f08fa3"],
 ["KOR","410","Hàn Quốc","Republic of Korea","Đại Hàn Dân Quốc","6 và 7-11-1989",1989,1872.375,51684564,"Seoul",[126.98,37.57],[127.8,36.4],"#8ccf9f"],
@@ -166,6 +167,7 @@ const dao=gan(tren.append("g").selectAll("circle").data([...HS,...TS].map(xy=>Ob
 const nho=gan(tren.append("g").selectAll("circle").data(TV.filter(t=>["SGP","HKG","BRN"].includes(t.ma))).join("circle").attr("class","nho").attr("r",5));
 const cham=tren.append("g").selectAll("circle").data(TV.filter(t=>t.tdxy&&t.ma!="SGP")).join("circle").attr("class","td").attr("r",3);
 const ghim=tren.append("circle").attr("class","ghim").attr("r",7).attr("display","none");
+const chi=tren.append("g").attr("class","chi");
 const chu=tren.append("g");
 const bd=document.createElement("canvas").getContext("2d");
 let W=0,H=0,pr,duong,T=d3.zoomIdentity,viTri=null;
@@ -198,21 +200,22 @@ function khungGiu(v,ms){const c=viTri;khung(v,ms);viTri=c}
 function toiDiem(xy,ms=1100){const p=pr(xy),r=W/5;bay(p[0]-r,p[1]-r*H/W,p[0]+r,p[1]+r*H/W,2.2,ms)}
 
 function datNhan(){
-  const k=T.k,P=xy=>T.apply(pr(xy)),ds=[],chua1=[];
+  const k=T.k,P=xy=>T.apply(pr(xy)),ds=[],chua1=[],chiDs=[];
   dao.attr("cx",d=>(d.xyP=P(d.diem))[0]).attr("cy",d=>d.xyP[1]).attr("r",k<3?1.6:k<8?2.4:3.2);
   nho.attr("cx",t=>P(t.xy)[0]).attr("cy",t=>P(t.xy)[1]).attr("display",k>30?"none":null).attr("r",k<2&&W<700?3.2:5);
   cham.attr("display",k>2.6?null:"none").attr("cx",t=>P(t.tdxy)[0]).attr("cy",t=>P(t.tdxy)[1]);
   const co=k<1.6&&W<700?11:13,them=(s,xy,lop,cs,dx=0,dy=4,neo="middle")=>{bd.font=`600 ${cs}px "Be Vietnam Pro",system-ui`;const w=bd.measureText(s).width,p=P(xy),nn=lop=="do"?"start":neo,x=p[0]+dx,y=p[1]+dy,a=nn=="start"?x:nn=="end"?x-w:x-w/2,h={s,x,y,lop,cs,nn,a,b:a+w,t:y-cs,d:y+4};
-    if(h.b<0||h.a>W||h.d<0||h.t>H)return;
-    for(const o of chua1)if(h.a<o.b+3&&h.b>o.a-3&&h.t<o.d&&h.d>o.t)return;chua1.push(h);ds.push(h)};
+    if(h.b<0||h.a>W||h.d<0||h.t>H)return null;
+    for(const o of chua1)if(h.a<o.b+3&&h.b>o.a-3&&h.t<o.d&&h.d>o.t)return null;chua1.push(h);ds.push(h);return h};
   if(tt.ky){const p=P(tt.ky.xy);ghim.attr("display",null).attr("cx",p[0]).attr("cy",p[1]);them(tt.ky.noi,tt.ky.xy,"",15,0,-14)}else ghim.attr("display","none");
-  const xa=k<2.6?{VNM:W<700?[[104,19.5],"end"]:[[106,21.5]],THA:[[98.5,14.5],"end"],MYS:[[100,4],"end"],PHL:[[127.5,12],"start"],TWN:[[123,23.7],"start"],JPN:[[142.5,36.5],"start"],KOR:[[127.5,31.5]]}:{};
-  const nhan=m=>{const t=M[m],n=["SGP","HKG","BRN"].includes(m),o=xa[m]||[t.xy];them(t.ten,o[0],"",co,0,n&&k<=30?-9:4,o[1])};
+  const xa=k<2.6?{VNM:W<700?[[104,19.5],"end"]:[[106,21.5]],THA:[[98.5,14.5],"end"],MYS:[[100,4],"end"],PHL:[[125.8,12.2],"start"],HKG:W<700?[[118.5,27.4],"end"]:[[119.5,27.4],"end"],TWN:[[123,23.2],"start"],JPN:[[142.5,36.5],"start"],KOR:[[127.8,32.5]]}:{};
+  const nhan=m=>{const t=M[m],n=["SGP","HKG","BRN"].includes(m),o=xa[m]||[t.xy],h=them(t.ten,o[0],"",co,0,n&&k<=30&&!xa[m]?-9:4,o[1]);
+    if(h&&m=="HKG"&&k<2.6){const d=P(t.xy);chiDs.push({id:m,x1:d[0],y1:d[1]-5.5,x2:d[0],y2:h.y+4})}};
   nhan("VNM");
   const dai=k>=3;
-  them(dai?"Quần đảo Hoàng Sa (Việt Nam)":"Hoàng Sa (VN)",dai?[112,17.1]:[112.8,16.6],dai?"":"do",dai?13:11,dai?0:4,dai?-9:W<700?-5:3);
-  them(dai?"Quần đảo Trường Sa (Việt Nam)":"Trường Sa (VN)",dai?[114,7.7]:[115,9.6],dai?"":"do",dai?13:11,dai?0:4,dai?18:W<700?8:5);
-  const uu=["VNM","USA","RUS","CHN","CAN","AUS","JPN","IDN","MEX","PER","CHL","NZL","PNG","THA","PHL","KOR","MYS","TWN","SGP","HKG","BRN"];
+  them(dai?"Quần đảo Hoàng Sa (Việt Nam)":"Hoàng Sa (VN)",dai?[112,17.1]:[112.8,17.0],dai?"":"do",dai?13:11,dai?0:4,dai?-9:W<700?-5:0);
+  them(dai?"Quần đảo Trường Sa (Việt Nam)":"Trường Sa (VN)",dai?[114,7.7]:[115.0,8.0],dai?"":"do",dai?13:11,dai?0:4,dai?18:W<700?8:5);
+  const uu=["VNM","USA","RUS","CHN","CAN","AUS","JPN","IDN","MEX","PER","CHL","NZL","PNG","PHL","HKG","TWN","THA","KOR","MYS","SGP","BRN"];
   if(tt.chon)uu.sort((a,b)=>(b==tt.chon)-(a==tt.chon));
   for(const m of uu)if(m!="VNM")nhan(m);
   if(k>=2.6)for(const t of TV)if(t.tdxy&&t.ma!="SGP")them(t.td,t.tdxy,"do",12,7,4);
@@ -220,6 +223,8 @@ function datNhan(){
   if(k>=2.6)them("Biển Đông",[113.2,13.8],"bien",16);
   them("Thái Bình Dương",[-160,8],"bien",W<700?14:20);
   if(W>700)them("Ấn Độ Dương",[82,-22],"bien",15);
+  chi.selectAll("line.nen").data(chiDs,d=>d.id).join("line").attr("class","nen").attr("x1",d=>d.x1).attr("y1",d=>d.y1).attr("x2",d=>d.x2).attr("y2",d=>d.y2);
+  chi.selectAll("line.net").data(chiDs,d=>d.id).join("line").attr("class","net").attr("x1",d=>d.x1).attr("y1",d=>d.y1).attr("x2",d=>d.x2).attr("y2",d=>d.y2);
   chu.selectAll("text").data(ds,d=>d.s+d.lop).join("text").attr("class",d=>d.lop).style("font-size",d=>d.cs+"px").style("text-anchor",d=>d.nn).attr("x",d=>d.x).attr("y",d=>d.y).text(d=>d.s)
 }
 function to(){nuoc.attr("fill",mau).classed("chua",chua);dao.attr("fill",mau(M.VNM)).classed("chua-cham",chua(M.VNM));nho.attr("fill",mau).classed("chua-cham",chua);
